@@ -14,3 +14,5 @@ Atuar em projetos que unam **Administração** e **TI**, contribuindo com análi
 - **Calculadora de Orçamento Pessoal (React)** – registro de despesas, totais mensais, persistência local. *(Em desenvolvimento)*
 - **Organização de Processos (ADM)** – modelo simples de mapeamento de processos (fluxo, papéis e indicadores).
   
+## 📫 Contato
+- **GitHub:** [MariaDev289](https://github.com/MariaDev289)
